@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c2d">
+  <title>عائلة آل عبدالدائم مصطفى علي</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">ع</div>
+    <div>
+      <p class="eyebrow">شجرة العائلة</p>
+      <h1>آل عبدالدائم مصطفى علي</h1>
+      <p class="subtitle">ودالضالع</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="welcome" class="panel welcome">
+      <span class="gold-line"></span>
+      <p class="eyebrow">أهلاً وسهلاً</p>
+      <h2>مرحباً بك في شجرة العائلة</h2>
+      <p class="muted">سجّل برمز العائلة للدخول واستعراض الفروع والأفراد.</p>
+      <label for="familyCode">رمز العائلة</label>
+      <input id="familyCode" type="password" inputmode="text" placeholder="أدخل الرمز السري">
+      <button id="enterBtn" class="primary">دخول</button>
+      <p id="loginMessage" class="message" role="status"></p>
+      <p class="tiny-note">نسخة تجريبية: رمز الدخول محفوظ داخل JavaScript، لذلك لا يُعدّ حماية حقيقية.</p>
+    </section>
+
+    <section id="app" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">الجذور</p>
+          <h2>عبدالدائم مصطفى علي</h2>
+          <p class="muted">1935 – 2021 · ودالضالع</p>
+        </div>
+        <button id="logoutBtn" class="quiet">خروج</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>18</strong><span>ابناً وبنتاً</span></div>
+        <div class="stat"><strong>8</strong><span>أبناء حليمة</span></div>
+        <div class="stat"><strong>8</strong><span>أبناء عزيزة</span></div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-wife="halima">حليمة حسن</button>
+        <button class="tab" data-wife="aziza">عزيزة</button>
+      </div>
+
+      <section class="panel branch-panel">
+        <div class="branch-title">
+          <div>
+            <p class="eyebrow">فرع الزوجة</p>
+            <h3 id="branchName">حليمة حسن</h3>
+          </div>
+          <span class="count-pill" id="branchCount">10 أفراد</span>
+        </div>
+        <div id="peopleList" class="people-list"></div>
+      </section>
+
+      <section id="personDetails" class="panel details" hidden>
+        <button id="closeDetails" class="close-btn" aria-label="إغلاق">×</button>
+        <p class="eyebrow">ملف الشخص</p>
+        <h3 id="detailName"></h3>
+        <div id="detailInfo" class="detail-info"></div>
+        <div id="detailChildren"></div>
+      </section>
+      <p class="footer-note">هذه نسخة أولية قابلة للتحديث عند اكتمال البيانات.</p>
+    </section>
+  </main>
+  <script src="js/family-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
