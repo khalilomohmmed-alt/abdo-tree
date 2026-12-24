@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4A1525">
+  <title>ملف الفرد · آل عبدالدائم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --burgundy-dark: #380E1B;
+      --burgundy: #5E1B30;
+      --burgundy-soft: #7D2A44;
+      --gold: #D4A34A;
+      --gold-bright: #F2D28B;
+      --gold-pale: #FBF3E2;
+      --ivory: #FAF6EE;
+      --card: #FFFDF9;
+      --ink: #24141A;
+      --muted: #6B565E;
+      --line: #E8D9BE;
+      --shadow-main: 0 24px 54px rgba(56, 14, 27, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Cairo", Tahoma, Arial, sans-serif;
+      background-color: var(--ivory);
+      background-image:
+        radial-gradient(ellipse at 50% -6%, rgba(212, 163, 74, 0.28), transparent 58%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C8983E' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M48 4 L62 34 L92 48 L62 62 L48 92 L34 62 L4 48 L34 34 Z'/%3E%3Ccircle cx='48' cy='48' r='14'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .topbar {
+      position: relative;
+      background: linear-gradient(135deg, var(--burgundy-dark) 0%, var(--burgundy) 56%, var(--burgundy-soft) 100%);
+      color: #FFF9EE;
+      padding: 26px 20px 34px;
+      border-radius: 0 0 36px 36px;
+      border-bottom: 2px solid rgba(242, 210, 139, 0.72);
+      box-shadow: 0 16px 38px rgba(56, 14, 27, 0.32);
+    }
+
+    .topbar-inner {
+      width: min(100% - 28px, 680px);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .topbar h1 { margin: 0; font-size: 22px; font-weight: 800; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25); }
+    .subtitle { margin: 4px 0 0; color: var(--gold-pale); font-size: 13px; line-height: 1.6; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .btn {
+      font: inherit;
+      cursor: pointer;
+      border-radius: 13px;
+      padding: 9px 15px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(242, 210, 139, 0.7);
+      background: var(--gold-pale);
+      color: var(--burgundy-dark);
+      transition: transform 0.15s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn:hover { background: #F5E6C4; transform: translateY(-1px); }
+
+    .btn.primary {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .container { width: min(100% - 28px, 680px); margin: 24px auto 52px; display: grid; gap: 18px; }
+
+    .panel {
+      position: relative;
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-radius: 28px;
+      padding: 24px 22px;
+      box-shadow: var(--shadow-main);
+      animation: riseIn 0.35s ease both;
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 21px;
+      border: 1px solid rgba(212, 163, 74, 0.32);
+      pointer-events: none;
+    }
+
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .eyebrow { font-size: 11px; color: var(--gold); font-weight: 800; margin: 0 0 6px; }
+    .muted { color: var(--muted); font-size: 13.5px; line-height: 1.85; }
+    label { display: block; font-size: 13px; font-weight: 700; color: var(--burgundy); margin: 14px 0 7px; }
+
+    input {
+      width: 100%;
+      padding: 13px 15px;
+      border: 1.5px solid var(--line);
+      border-radius: 16px;
+      background: #FFFDF8;
+      color: var(--ink);
+      font: inherit;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(212, 163, 74, 0.24);
+    }
+
+    .submit-btn {
+      width: 100%;
+      margin-top: 12px;
+      background: linear-gradient(135deg, var(--burgundy-dark) 0%, var(--burgundy) 55%, var(--burgundy-soft) 100%);
+      color: var(--gold-bright);
+      border: 1px solid rgba(242, 210, 139, 0.62);
+      border-radius: 16px;
+      padding: 13px;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(56, 14, 27, 0.25);
+    }
+
+    .err { color: #A11D33; font-size: 12.5px; margin-top: 10px; min-height: 18px; font-weight: 700; }
+
+    .highlights {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge-item {
+      background: var(--gold-pale);
+      color: var(--burgundy-dark);
+      border: 1px solid rgba(212, 163, 74, 0.6);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .info-grid { position: relative; z-index: 1; display: grid; gap: 6px; font-size: 13.5px; }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--line);
+      padding: 10px 4px;
+    }
+
+    .info-row:last-child { border-bottom: 0; }
+    .info-row span:first-child { color: var(--muted); }
+    .children-wrap { position: relative; z-index: 1; margin-top: 14px; }
+    .children-title { font-size: 14px; color: var(--burgundy-dark); margin: 0 0 10px; }
+
+    .child-chip {
+      display: inline-block;
+      background: var(--gold-pale);
+      color: var(--burgundy-dark);
+      border: 1px solid rgba(212, 163, 74, 0.58);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 0 0 7px 6px;
+    }
+
+    .poem-card {
+      position: relative;
+      margin: 0;
+      padding: 30px 22px 24px;
+      border-radius: 28px;
+      background: linear-gradient(155deg, var(--burgundy-dark) 0%, var(--burgundy) 100%);
+      color: #FFF8E8;
+      border: 1.5px solid var(--gold-bright);
+      box-shadow: 0 18px 36px rgba(56, 14, 27, 0.28);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .poem-card::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 21px;
+      border: 1px dashed rgba(242, 210, 139, 0.52);
+      pointer-events: none;
+    }
+
+    .poem-tag {
+      position: relative;
+      display: inline-block;
+      font-family: "Aref Ruqaa", serif;
+      font-size: 16px;
+      color: var(--burgundy-dark);
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 3px 18px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .poem-verses {
+      position: relative;
+      font-family: "Amiri", serif;
+      font-size: 24px;
+      line-height: 2.2;
+      color: var(--gold-bright);
+      margin: 0 0 14px;
+      white-space: pre-line;
+    }
+
+    .poem-footer {
+      position: relative;
+      font-size: 12.5px;
+      color: var(--gold-pale);
+      border-top: 1px solid rgba(242, 210, 139, 0.32);
+      padding-top: 12px;
+      margin-bottom: 14px;
+    }
+
+    .poem-actions { position: relative; display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+    .copy-status { position: relative; font-size: 12px; color: var(--gold-bright); margin-top: 10px; min-height: 18px; font-weight: 700; }
+    [hidden] { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    @media print {
+      .actions, .poem-actions { display: none; }
+      body { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1 id="personTitle">ملف الفرد</h1>
+        <p class="subtitle" id="personSubtitle">آل عبدالدائم مصطفى علي · ودالضالع</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="index.html">العودة للشجرة</a>
+        <button class="btn primary" type="button" id="printBtn" hidden onclick="window.print()">طباعة / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel" id="spouseGate" hidden>
+      <p class="eyebrow">تحقق العائلة</p>
+      <h2 id="gateTitle" style="margin:0 0 6px;color:var(--burgundy-dark);">تحقق من هوية الزائر</h2>
+      <p class="muted" id="gatePrompt"></p>
+      <label for="spouseInput" id="spouseLabel">الاسم الأول من الزوج أو الزوجة</label>
+      <input id="spouseInput" type="text" placeholder="اكتب الاسم الأول فقط..." autocomplete="off">
+      <button class="submit-btn" type="button" id="verifySpouseBtn">تحقق وافتح الملف</button>
+      <div class="err" id="gateError" role="status"></div>
+    </section>
+
+    <div id="profileContent" hidden style="display:grid;gap:18px;">
+      <blockquote class="poem-card">
+        <span class="poem-tag" id="poemTag">✦ قصيدة إهداء ✦</span>
+        <p class="poem-verses" id="poemVerses"></p>
+        <div class="poem-footer" id="poemCaption"></div>
+        <div class="poem-actions">
+          <button class="btn" type="button" id="copyPoemBtn">نسخ القصيدة</button>
+          <button class="btn" type="button" id="copyLinkBtn">نسخ رابط الملف</button>
+        </div>
+        <div class="copy-status" id="copyStatus"></div>
+      </blockquote>
+
+      <section class="panel">
+        <p class="eyebrow">البيانات الشخصية</p>
+        <div class="highlights" id="detailHighlights"></div>
+        <div class="info-grid" id="detailInfo"></div>
+        <div class="children-wrap" id="detailChildren"></div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const AUTH_KEY = "family_tree_authed_v1";
+
+    const fallbackPeople = {
+      "shae-aldin": { id: "shae-aldin", name: "شاع الدين عبدالدائم", branchName: "حليمة حسن علي مدني", type: "ابن", birthYear: 1959, spouse: "حنان", residence: "مصر", occupation: "أستاذ ومربي", education: "جامعي", roleNote: "الابن الأكبر · صرخة الولادة الأولى · الأبو الربّى الإخوان", children: ["محمد", "ريان", "رفيدة", "ريم", "فاطمة"] },
+      "azhari": { id: "azhari", name: "أزهري عبدالدائم", branchName: "حليمة حسن علي مدني", type: "ابن", birthYear: 1968, spouse: "نعمة حاج علي", residence: "السعودية", education: "جامعي", children: ["محمد", "يوسف", "عبدالله", "مصطفى", "حاج علي", "بشرى", "دفع الله"] },
+      "ezz-aldin": { id: "ezz-aldin", name: "عزالدين عبدالدائم", branchName: "حليمة حسن علي مدني", type: "ابن", birthYear: 1970, spouse: "طيبة علي", residence: "السعودية", occupation: "مستثمر", education: "جامعي", roleNote: "عزّ الحارة ومُعين الناس", children: ["أسيل", "محمد عزالدين", "حليمة", "إسراء", "حنين", "حلا"] },
+      "abdullah": { id: "abdullah", name: "عبدالله عبدالدائم", branchName: "حليمة حسن علي مدني", type: "ابن", birthYear: 1971, spouse: "سلمى الحاج", residence: "السودان", occupation: "مدرب رياضي", education: "جامعي", children: ["تامر", "محمد", "تالين", "ترتيل", "تبيان"] },
+      "najm-aldin": { id: "najm-aldin", name: "نجم الدين عبدالدائم", branchName: "حليمة حسن علي مدني", type: "ابن", birthYear: 1976, spouse: "هند علي", residence: "السودان", occupation: "ضابط شرطة", education: "جامعي", roleNote: "سند المحتاج وعون الناس", children: ["أحمد", "لينا", "لمى", "لمار", "إيثار", "محمد", "أريام"] },
+      "mohammed": { id: "mohammed", name: "محمد عبدالدائم", branchName: "حليمة حسن علي مدني", type: "ابن", birthYear: 1979, spouse: "آمنة ياسين", residence: "السعودية", education: "جامعي", roleNote: "آخر العنقود · أبو كريم · ضحوك القلب", children: ["فارس", "رنا", "كريم", "ياسين"] },
+      "iqbal": { id: "iqbal", name: "إقبال عبدالدائم", branchName: "حليمة حسن علي مدني", type: "بنت", birthYear: 1966, spouse: "محمد سراج مصطفى", residence: "السعودية", roleNote: "أم خليل · طباخة العائلة وحنينة القلب", children: ["خالد محمد سراج", "وليد خالد محمد سراج", "خليل محمد سراج"] },
+      "hajar": { id: "hajar", name: "هاجر عبدالدائم", branchName: "حليمة حسن علي مدني", type: "بنت", birthYear: 1974, spouse: "أحمد محمد توم", residence: "السعودية", roleNote: "هجورة · سند الإخوان وعونهم", children: ["مصطفى الأمين", "روميساء أحمد", "محمد أحمد"] },
+      "fathia": { id: "fathia", name: "فتحية عبدالدائم", branchName: "حليمة حسن علي مدني", type: "بنت", birthYear: 1977, spouse: "بشرى علي حسن مدني", residence: "السعودية" },
+      "zuhal": { id: "zuhal", name: "زحل عبدالدائم", branchName: "حليمة حسن علي مدني", type: "بنت", birthYear: 1982, spouse: "سموأل عبدالرحيم", residence: "السودان", education: "جامعي", children: ["ريناد", "رتاج", "عبدالرحيم", "رنيم"] },
+      "mustafa": { id: "mustafa", name: "مصطفى", branchName: "عزيزة الصديق عمر", type: "ابن", birthYear: 2006 },
+      "al-amin": { id: "al-amin", name: "الأمين", branchName: "عزيزة الصديق عمر", type: "ابن", birthYear: 2008 },
+      "najla": { id: "najla", name: "نجلاء", branchName: "عزيزة الصديق عمر", type: "بنت", spouse: "دفع الله محمود", children: ["تنزيل", "محمود", "موفق", "سحر"] },
+      "lamia": { id: "lamia", name: "لمياء", branchName: "عزيزة الصديق عمر", type: "بنت", spouse: "عوض", children: ["محمد"] },
+      "fatima": { id: "fatima", name: "فاطمة", branchName: "عزيزة الصديق عمر", type: "بنت", spouse: "محمد صديق", children: ["مكة", "الصديق"] },
+      "layali": { id: "layali", name: "ليالي", branchName: "عزيزة الصديق عمر", type: "بنت", spouse: "علي قماد", children: ["سحر"] },
+      "wijdan": { id: "wijdan", name: "وجدان", branchName: "عزيزة الصديق عمر", type: "بنت", spouse: "صديق", children: ["نور العين"] },
+      "eman": { id: "eman", name: "إيمان", branchName: "عزيزة الصديق عمر", type: "بنت", spouse: "غير متزوجة", education: "الصف الأول الثانوي" }
+    };
+
+    const customPoems = {
+      "shae-aldin": `يا شاعَ الدّينِ صرخةَ أوّلِ الميلادْ\nأستاذُنا ومربّينا على الأمجادْ\nأنتَ الأبُ الّذي ربّى إخوانَهُ\nبِالحلمِ والتّوجيهِ في كُلِّ الميعادْ\nتبقى كبيراً في القلوبِ مُكرّماً\nما لاحَ نجمٌ أو تَعاقبَتِ الآبادْ`,
+      "ezz-aldin": `يا عزَّ الدّينِ يا رُكنَ الكرمْ\nيا ذو العِلمِ الجامعيِّ والهِمَمْ\nمستثمرٌ يسعى لِكلِّ فضيلةٍ\nوعَوناً لِلنّاسِ في كُلِّ ألمْ\nوإذا دَعَتْ يوماً ملمّاتُ الحارةِ\nتلقاهُ سَيفاً حاضراً لا ينهزمْ`,
+      "najm-aldin": `يا نجمَ الدّينِ يا درعَ الحِمى\nيا مَن إذا احتاجَ الورى لَبّى وهَمى\nضابطُ العزِّ الّذي في صَدقِهِ\nأمنٌ وطمأنينةٌ تُحيي الحِمى\nتُغيثُ مَن ناداكَ في كُلِّ المَدى\nوتظلُّ في ودٍّ وفيّاً دائِما`,
+      "mohammed": `يا محمّدُ يا خِتامَ العِقدِ والزّينْ\nيا أبا كريمٍ يا بهجةَ العَينْ\nضحوكُ وجْهٍ أبيضُ القَلبِ الّذي\nيفيضُ حِناناً في يَسارٍ ويَمينْ\nآخرُ العنقودِ مِسكٌ خِتامُهُ\nطيبُ الشّمائلِ ثابتٌ في الكِلمتينْ`,
+      "iqbal": `يا إقبالُ يا أمَّ خليلٍ يا ندى\nيا طاهِرةَ الكفّينِ في كُلِّ المَدى\nطباخةَ المَجدِ الّتي بِملاحِها\nتجمعُ شَملَ الأهلِ في أبهى هُدى\nحنّانةٌ تُحبُّ كُلَّ النّاسِ في\nصِدقٍ وصفاءٍ لا يزولُ أبدا`,
+      "hajar": `يا هجورةُ يا بسمةَ الإخوانْ\nيا مَن تُساندُهُم بِكُلِّ أمانْ\nإنْ ضاقَ دربٌ أو تَعسّرَ مَطلبٌ\nتلقاكِ أوّلَ مَن يَمدُّ بَنانْ\nفي الحُبِّ والتّقديرِ أنتِ منارةٌ\nتبقينَ ذُخرَ الأهلِ في الأزمانْ`,
+      "abdullah": `يا عبدَاللهِ يا رُكنَ الوفا\nمدرِّبَ العزمِ الّذي لا يُكتفى\nتُخرّجُ الأبطالَ في أبهى مدى\nوتظلُّ في دربِ المروءةِ مُصطفى`
+    };
+
+    const kunyaById = {
+      "shae-aldin": "أبا محمد",
+      "azhari": "أبا محمد",
+      "ezz-aldin": "أبا محمد",
+      "abdullah": "أبا تامر",
+      "najm-aldin": "أبا أحمد",
+      "mohammed": "أبا كريم",
+      "iqbal": "أم خليل",
+      "hajar": "أم مصطفى",
+      "fathia": "أم بشرى",
+      "zuhal": "أم ريناد",
+      "najla": "أم تنزيل",
+      "lamia": "أم محمد",
+      "fatima": "أم مكة",
+      "layali": "أم سحر",
+      "wijdan": "أم نور العين"
+    };
+
+    function normalizeArabic(text) {
+      return (text || "")
+        .trim()
+        .toLowerCase()
+        .replace(/[\u064B-\u065F]/g, "")
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/\s+/g, " ");
+    }
+
+    function getFirstName(fullName) {
+      const normalized = normalizeArabic(fullName);
+      return normalized ? normalized.split(" ")[0] : "";
+    }
+
+    function hasVerifiableSpouse(person) {
+      if (!person || !person.spouse) return false;
+      const n = normalizeArabic(person.spouse);
+      return n !== "" && !n.includes("غير متزوج");
+    }
+
+    function matchesFirstSpouseName(input, spouse) {
+      const entered = normalizeArabic(input);
+      const expectedFirst = getFirstName(spouse);
+      if (!entered || !expectedFirst) return false;
+      return !entered.includes(" ") && entered === expectedFirst;
+    }
+
+    function buildPoem(person) {
+      const address = kunyaById[person.id] || person.name.split(" ")[0].trim();
+      let poem = customPoems[person.id];
+
+      if (!poem) {
+        if (person.type === "ابن") {
+          poem = `يا ${person.name.split(" ")[0].trim()} يا سليلَ الأكرمينْ\nيا مَن لهُ في المَجدِ أصدقُ يَقينْ\nيمضي بِعزمٍ لا يلينُ ولا يَهِينْ\nويصونُ إرثَ الأهلِ في كُلِّ حِينْ`;
+        } else {
+          poem = `يا ${person.name.split(" ")[0].trim()} يا زهرةً في الدّوحةِ\nيا بسمةً في قلبِ مَن رَبَّوْكِ\nتزهو بِطيبِ الأصلِ في كُلِّ المَدى\nوتظلُّ ذِكرى العِزِّ في أرجائِكِ`;
+        }
+      }
+
+      if (kunyaById[person.id]) {
+        const lines = poem.split("\n");
+        lines[0] = lines[0].replace(/^يا\s+[^\s]+(?:\s+[^\s]+)?/, `يا ${address}`);
+        poem = lines.join("\n");
+      }
+      return poem;
+    }
+
+    function renderProfile(person) {
+      document.getElementById("spouseGate").hidden = true;
+      document.getElementById("profileContent").hidden = false;
+      document.getElementById("printBtn").hidden = false;
+
+      const poem = buildPoem(person);
+      const address = kunyaById[person.id] || person.name;
+      document.getElementById("poemTag").textContent = `✦ قصيدة لـ ${address} ✦`;
+      document.getElementById("poemVerses").textContent = poem;
+      document.getElementById("poemCaption").textContent =
+        person.roleNote ? `${person.roleNote} — إهداء من شجرة آل عبدالدائم` : "إهداء من شجرة آل عبدالدائم";
+
+      const badges = [person.type, person.residence, person.education ? `تعليم ${person.education}` : null].filter(Boolean);
+      document.getElementById("detailHighlights").innerHTML = badges
+        .map((b) => `<span class="badge-item">${b}</span>`)
+        .join("");
+
+      const rows = [
+        ["الاسم", person.name],
+        ["الصفة", person.type],
+        ["الفرع", person.branchName],
+        ["المهنة", person.occupation],
+        ["التعليم", person.education],
+        ["سنة الميلاد", person.birthYear],
+        ["الزوج / الزوجة", hasVerifiableSpouse(person) ? person.spouse : null],
+        ["الإقامة", person.residence]
+      ].filter(([, val]) => val !== undefined && val !== null && String(val).trim() !== "");
+
+      const infoEl = document.getElementById("detailInfo");
+      infoEl.innerHTML = "";
+      rows.forEach(([label, val]) => {
+        const row = document.createElement("div");
+        row.className = "info-row";
+        row.innerHTML = `<span>${label}</span><strong>${val}</strong>`;
+        infoEl.appendChild(row);
+      });
+
+      const childrenEl = document.getElementById("detailChildren");
+      childrenEl.innerHTML = "";
+      if (person.children && person.children.length) {
+        const h = document.createElement("h3");
+        h.className = "children-title";
+        h.textContent = `الأبناء (${person.children.length})`;
+        childrenEl.appendChild(h);
+        person.children.forEach((child) => {
+          const chip = document.createElement("span");
+          chip.className = "child-chip";
+          chip.textContent = child;
+          childrenEl.appendChild(chip);
+        });
+      }
+
+      const statusEl = document.getElementById("copyStatus");
+      document.getElementById("copyPoemBtn").onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(poem);
+          statusEl.textContent = "تم نسخ القصيدة بنجاح.";
+        } catch (e) {
+          statusEl.textContent = "تعذّر النسخ تلقائياً.";
+        }
+      };
+
+      document.getElementById("copyLinkBtn").onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          statusEl.textContent = "تم نسخ رابط الملف.";
+        } catch (e) {
+          statusEl.textContent = "تعذّر نسخ الرابط تلقائياً.";
+        }
+      };
+    }
+
+    function loadPerson() {
+      localStorage.setItem(AUTH_KEY, "1");
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id");
+      let person = null;
+
+      try {
+        const stored = JSON.parse(localStorage.getItem("selectedFamilyPerson") || sessionStorage.getItem("selectedFamilyPerson") || "null");
+        if (stored && (!id || stored.id === id)) person = stored;
+      } catch (e) {}
+
+      if (id && fallbackPeople[id]) {
+        person = { ...fallbackPeople[id], ...(person || {}) };
+      }
+      if (!person) person = fallbackPeople["shae-aldin"];
+
+      document.title = `${person.name} · آل عبدالدائم`;
+      document.getElementById("personTitle").textContent = person.name;
+      const subtitleParts = [person.type, person.branchName ? `فرع ${person.branchName}` : null, person.roleNote || null].filter(Boolean);
+      document.getElementById("personSubtitle").textContent = subtitleParts.join(" · ");
+
+      const needsCheck = hasVerifiableSpouse(person);
+
+      if (!needsCheck) {
+        renderProfile(person);
+        return;
+      }
+
+      const gate = document.getElementById("spouseGate");
+      const prompt = document.getElementById("gatePrompt");
+      const label = document.getElementById("spouseLabel");
+      const input = document.getElementById("spouseInput");
+      const error = document.getElementById("gateError");
+      const roleWord = person.type === "ابن" ? "زوجته" : "زوجه";
+
+      gate.hidden = false;
+      label.textContent = "الاسم الأول من الزوج أو الزوجة";
+      prompt.textContent = `للتأكد أنك فرداً من عائلة آل عبدالدائم، أدخل الاسم الأول من زوج أو زوجة ${person.name} (${roleWord}).`;
+
+      const submit = () => {
+        if (matchesFirstSpouseName(input.value, person.spouse)) {
+          error.textContent = "";
+          renderProfile(person);
+        } else {
+          error.textContent = `أدخل الاسم الأول فقط من ${roleWord} بشكل صحيح.`;
+        }
+      };
+
+      document.getElementById("verifySpouseBtn").addEventListener("click", submit);
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") submit();
+      });
+    }
+
+    loadPerson();
+  </script>
+</body>
+</html>
