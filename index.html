@@ -3,15 +3,485 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123c2d">
+  <meta name="theme-color" content="#4A1525">
   <title>عائلة آل عبدالدائم مصطفى علي</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --burgundy-dark: #380E1B;
+      --burgundy: #5E1B30;
+      --burgundy-soft: #7D2A44;
+      --gold: #D4A34A;
+      --gold-bright: #F2D28B;
+      --gold-pale: #FBF3E2;
+      --ivory: #FAF6EE;
+      --card: #FFFDF9;
+      --ink: #24141A;
+      --muted: #6B565E;
+      --line: #E8D9BE;
+      --shadow-main: 0 24px 54px rgba(56, 14, 27, 0.16);
+      --shadow-card: 0 12px 28px rgba(56, 14, 27, 0.09);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Cairo", Tahoma, Arial, sans-serif;
+      background-color: var(--ivory);
+      background-image:
+        radial-gradient(ellipse at 50% -6%, rgba(212, 163, 74, 0.28), transparent 58%),
+        radial-gradient(circle at 90% 25%, rgba(94, 27, 48, 0.06), transparent 45%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C8983E' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M48 4 L62 34 L92 48 L62 62 L48 92 L34 62 L4 48 L34 34 Z'/%3E%3Ccircle cx='48' cy='48' r='14'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3Cpath d='M0 0 L18 18 M96 0 L78 18 M0 96 L18 78 M96 96 L78 78'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .topbar {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--burgundy-dark) 0%, var(--burgundy) 56%, var(--burgundy-soft) 100%);
+      color: #FFF9EE;
+      padding: 28px 20px 38px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-radius: 0 0 36px 36px;
+      box-shadow: 0 16px 38px rgba(56, 14, 27, 0.32);
+      border-bottom: 2px solid rgba(242, 210, 139, 0.72);
+    }
+
+    .topbar::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.22;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23F2D28B' stroke-width='1'%3E%3Cpolygon points='40,6 52,28 74,40 52,52 40,74 28,52 6,40 28,28'/%3E%3Ccircle cx='40' cy='40' r='10'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .topbar::after {
+      content: "";
+      position: absolute;
+      left: 10%;
+      right: 10%;
+      bottom: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-bright), transparent);
+      opacity: 0.85;
+    }
+
+    .brand-mark {
+      position: relative;
+      z-index: 1;
+      flex: 0 0 auto;
+      width: 64px;
+      height: 64px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(242, 210, 139, 0.28), rgba(56, 14, 27, 0.72));
+      border: 1.5px solid var(--gold-bright);
+      box-shadow: 0 0 0 4px rgba(212, 163, 74, 0.2), inset 0 0 18px rgba(242, 210, 139, 0.25);
+      color: var(--gold-bright);
+      display: grid;
+      place-items: center;
+      font-family: "Aref Ruqaa", "Amiri", serif;
+      font-size: 35px;
+      font-weight: 700;
+    }
+
+    .brand-text { position: relative; z-index: 1; }
+
+    .brand-top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .mashallah-badge {
+      font-family: "Aref Ruqaa", "Amiri", serif;
+      font-size: 16px;
+      color: var(--burgundy-dark);
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 1px 14px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    .topbar h1 {
+      font-size: 21px;
+      margin: 0;
+      font-weight: 800;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+    }
+
+    .subtitle { margin: 3px 0 0; color: var(--gold-pale); font-size: 13px; }
+    .eyebrow { font-size: 11px; color: var(--gold); font-weight: 800; margin: 0 0 5px; letter-spacing: 0.2px; }
+    .topbar .eyebrow { color: var(--gold-bright); margin-bottom: 0; }
+
+    .container { width: min(100% - 28px, 570px); margin: 24px auto 52px; }
+
+    .panel {
+      position: relative;
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-radius: 28px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-main);
+      overflow: hidden;
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 21px;
+      border: 1px solid rgba(212, 163, 74, 0.36);
+      pointer-events: none;
+    }
+
+    .welcome { margin-top: 8px; animation: riseIn 0.4s ease both; }
+
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .arabesque-divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .arabesque-divider::before,
+    .arabesque-divider::after {
+      content: "";
+      flex: 1;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .arabesque-divider span {
+      font-family: "Aref Ruqaa", serif;
+      color: var(--burgundy);
+      font-size: 18px;
+      padding: 0 4px;
+    }
+
+    h2 { font-size: 22px; margin-bottom: 7px; color: var(--burgundy-dark); font-weight: 800; }
+    .muted { color: var(--muted); font-size: 13.5px; line-height: 1.85; }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin: 18px 0 7px;
+    }
+
+    .input-wrap { position: relative; display: flex; align-items: center; }
+
+    input {
+      width: 100%;
+      padding: 14px 16px 14px 72px;
+      border: 1.5px solid var(--line);
+      border-radius: 16px;
+      background: #FFFDF8;
+      color: var(--ink);
+      font: inherit;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    input:focus {
+      border-color: var(--gold);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 4px rgba(212, 163, 74, 0.24);
+    }
+
+    .toggle-pass {
+      position: absolute;
+      left: 9px;
+      background: var(--gold-pale);
+      color: var(--burgundy);
+      border: 1px solid rgba(212, 163, 74, 0.55);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 11px;
+      transition: background 0.18s ease, transform 0.15s ease;
+    }
+
+    .toggle-pass:hover { background: #F5E6C4; }
+
+    button { font: inherit; cursor: pointer; border: 0; }
+
+    .primary {
+      width: 100%;
+      margin-top: 14px;
+      background: linear-gradient(135deg, var(--burgundy-dark) 0%, var(--burgundy) 55%, var(--burgundy-soft) 100%);
+      color: var(--gold-bright);
+      border: 1px solid rgba(242, 210, 139, 0.62);
+      border-radius: 16px;
+      padding: 14px;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 0 12px 24px rgba(56, 14, 27, 0.26);
+      transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .primary:hover { filter: brightness(1.07); box-shadow: 0 14px 28px rgba(56, 14, 27, 0.32); }
+    .primary:active { transform: scale(0.99); }
+
+    .message { font-size: 12.5px; color: #A11D33; margin: 10px 0 0; min-height: 18px; font-weight: 700; }
+    .tiny-note, .footer-note { font-size: 11.5px; line-height: 1.85; color: #857178; margin: 16px 0 0; }
+
+    .section-heading {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 4px 2px 16px;
+    }
+
+    .section-heading h2 { margin-bottom: 2px; }
+
+    .quiet {
+      background: var(--gold-pale);
+      color: var(--burgundy-dark);
+      border: 1px solid rgba(212, 163, 74, 0.7);
+      padding: 9px 16px;
+      border-radius: 13px;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.15s ease, background 0.18s ease;
+    }
+
+    .quiet:hover { background: #F4E4C3; transform: translateY(-1px); }
+
+    .poem-card {
+      position: relative;
+      margin: 0 0 18px;
+      padding: 26px 20px 20px;
+      border-radius: 26px;
+      background: linear-gradient(155deg, var(--burgundy-dark) 0%, var(--burgundy) 100%);
+      color: #FFF8E8;
+      border: 1.5px solid var(--gold-bright);
+      box-shadow: 0 16px 34px rgba(56, 14, 27, 0.25);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .poem-card::before {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border-radius: 20px;
+      border: 1px dashed rgba(242, 210, 139, 0.52);
+      pointer-events: none;
+    }
+
+    .poem-tag {
+      position: relative;
+      display: inline-block;
+      font-family: "Aref Ruqaa", serif;
+      font-size: 15px;
+      color: var(--burgundy-dark);
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 2px 17px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .poem-verses {
+      position: relative;
+      font-family: "Amiri", serif;
+      font-size: 21px;
+      line-height: 2.15;
+      color: var(--gold-bright);
+      margin: 0 0 12px;
+    }
+
+    .poem-caption {
+      position: relative;
+      font-size: 12px;
+      color: var(--gold-pale);
+      border-top: 1px solid rgba(242, 210, 139, 0.32);
+      padding-top: 10px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .stat {
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-top: 3.5px solid var(--gold);
+      border-radius: 20px;
+      padding: 15px 8px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease;
+    }
+
+    .stat:hover { transform: translateY(-2px); }
+    .stat strong { display: block; color: var(--burgundy); font-size: 26px; line-height: 1.15; }
+    .stat span { font-size: 11px; color: var(--muted); font-weight: 700; }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin: 0 0 12px;
+      background: #F1E5CE;
+      padding: 5px;
+      border-radius: 17px;
+      border: 1px solid var(--line);
+    }
+
+    .tab {
+      flex: 1;
+      background: transparent;
+      color: var(--muted);
+      border-radius: 13px;
+      padding: 10px 6px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .tab.active {
+      background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy));
+      color: var(--gold-bright);
+      box-shadow: 0 5px 14px rgba(56, 14, 27, 0.24);
+    }
+
+    .toolbar {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .search-input {
+      padding: 11px 15px;
+      border-radius: 14px;
+      font-size: 13px;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      flex: 1;
+      background: var(--gold-pale);
+      color: var(--burgundy);
+      border: 1px solid rgba(212, 163, 74, 0.45);
+      border-radius: 11px;
+      padding: 6px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+
+    .filter-pill.active {
+      background: var(--burgundy);
+      color: var(--gold-bright);
+      border-color: var(--burgundy-dark);
+    }
+
+    .branch-panel { padding: 20px; }
+    .branch-title { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .branch-title h3 { margin: 0; font-size: 18px; color: var(--burgundy-dark); }
+
+    .count-pill {
+      background: var(--gold-pale);
+      color: var(--burgundy);
+      border: 1px solid rgba(212, 163, 74, 0.65);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .people-list { position: relative; z-index: 1; display: grid; gap: 9px; }
+
+    .person {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: right;
+      padding: 13px 16px;
+      border: 1px solid var(--line);
+      border-right: 4px solid var(--gold);
+      background: #FFFDF9;
+      border-radius: 16px;
+      color: var(--ink);
+      transition: transform 0.16s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .person:hover {
+      background: var(--gold-pale);
+      border-color: var(--gold);
+      transform: translateX(-3px);
+      box-shadow: 0 8px 18px rgba(56, 14, 27, 0.08);
+    }
+
+    .person:active { transform: scale(0.99); }
+    .person-name { font-weight: 700; font-size: 14px; color: var(--burgundy-dark); }
+    .person-meta { display: block; color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+    .chevron { color: var(--gold); font-size: 23px; line-height: 1; transition: transform 0.16s ease; }
+    .person:hover .chevron { transform: translateX(-3px); }
+
+    .empty-state {
+      text-align: center;
+      padding: 20px 12px;
+      color: var(--muted);
+      font-size: 13px;
+      border: 1px dashed var(--line);
+      border-radius: 16px;
+      background: #FFFDF8;
+    }
+
+    .footer-note { text-align: center; margin: 18px 0; }
+
+    [hidden] { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    @media (min-width: 600px) {
+      .container { margin-top: 28px; }
+      .topbar { justify-content: center; }
+      .topbar > div:last-child { width: min(100% - 98px, 492px); }
+    }
+  </style>
 </head>
 <body>
   <header class="topbar">
-    <div class="brand-mark">ع</div>
-    <div>
-      <p class="eyebrow">شجرة العائلة</p>
+    <div class="brand-mark" aria-hidden="true">ع</div>
+    <div class="brand-text">
+      <div class="brand-top-row">
+        <p class="eyebrow">شجرة العائلة</p>
+        <span class="mashallah-badge">ماشاء الله</span>
+      </div>
       <h1>آل عبدالدائم مصطفى علي</h1>
       <p class="subtitle">ودالضالع</p>
     </div>
@@ -19,36 +489,50 @@
 
   <main class="container">
     <section id="welcome" class="panel welcome">
-      <span class="gold-line"></span>
+      <div class="arabesque-divider" aria-hidden="true"><span>✦ ماشاء الله ✦</span></div>
       <p class="eyebrow">أهلاً وسهلاً</p>
       <h2>مرحباً بك في شجرة العائلة</h2>
       <p class="muted">سجّل برمز العائلة للدخول واستعراض الفروع والأفراد.</p>
       <label for="familyCode">رمز العائلة</label>
-      <input id="familyCode" type="password" inputmode="text" placeholder="أدخل الرمز السري">
+      <div class="input-wrap">
+        <input id="familyCode" type="password" inputmode="text" placeholder="أدخل الرمز السري">
+        <button id="toggleCodeBtn" class="toggle-pass" type="button">إظهار</button>
+      </div>
       <button id="enterBtn" class="primary">دخول</button>
       <p id="loginMessage" class="message" role="status"></p>
-      <p class="tiny-note">نسخة تجريبية: رمز الدخول محفوظ داخل JavaScript، لذلك لا يُعدّ حماية حقيقية.</p>
+      <p class="tiny-note">هذه شجرة تعريفية تخص آل عبدالدائم تم النشر بواسطة خليل.</p>
     </section>
 
     <section id="app" hidden>
       <div class="section-heading">
         <div>
-          <p class="eyebrow">الجذور</p>
+          <p class="eyebrow">الجذور · ماشاء الله</p>
           <h2>عبدالدائم مصطفى علي</h2>
           <p class="muted">1935 – 2021 · ودالضالع</p>
         </div>
         <button id="logoutBtn" class="quiet">خروج</button>
       </div>
 
+      <blockquote class="poem-card" aria-label="أبيات شعرية للعائلة">
+        <span class="poem-tag">✦ في رحاب الجذور ✦</span>
+        <p class="poem-verses">
+          ماشاء الله على جذورٍ رسَتْ كالجبال<br>
+          سقَـتْ ودالضالعِ عزّاً وطيبَ خِـصال<br>
+          عبدالدائمُ ذِكرُهُ في القلوبِ منـارُ<br>
+          وذريّـةٌ تزهـو بـهـا الأجيـال
+        </p>
+        <footer class="poem-caption">إرثٌ يُحفظ بالوفاء، وأسماءٌ تتوارث المجد.</footer>
+      </blockquote>
+
       <div class="stats">
         <div class="stat"><strong>18</strong><span>ابناً وبنتاً</span></div>
-        <div class="stat"><strong>8</strong><span>أبناء حليمة</span></div>
+        <div class="stat"><strong>10</strong><span>أبناء حليمة</span></div>
         <div class="stat"><strong>8</strong><span>أبناء عزيزة</span></div>
       </div>
 
       <div class="tabs" role="tablist">
         <button class="tab active" data-wife="halima">حليمة حسن</button>
-        <button class="tab" data-wife="aziza">عزيزة</button>
+        <button class="tab" data-wife="aziza">عزيزة الصديق</button>
       </div>
 
       <section class="panel branch-panel">
@@ -59,20 +543,212 @@
           </div>
           <span class="count-pill" id="branchCount">10 أفراد</span>
         </div>
+
+        <div class="toolbar">
+          <input id="searchInput" class="search-input" type="search" placeholder="ابحث بالاسم أو المهنة أو البلد..." autocomplete="off">
+          <div class="filter-pills" role="group" aria-label="تصفية حسب الصفة">
+            <button type="button" class="filter-pill active" data-filter="all">الكل</button>
+            <button type="button" class="filter-pill" data-filter="ابن">الأبناء</button>
+            <button type="button" class="filter-pill" data-filter="بنت">البنات</button>
+          </div>
+        </div>
+
         <div id="peopleList" class="people-list"></div>
       </section>
 
-      <section id="personDetails" class="panel details" hidden>
-        <button id="closeDetails" class="close-btn" aria-label="إغلاق">×</button>
-        <p class="eyebrow">ملف الشخص</p>
-        <h3 id="detailName"></h3>
-        <div id="detailInfo" class="detail-info"></div>
-        <div id="detailChildren"></div>
-      </section>
-      <p class="footer-note">هذه نسخة أولية قابلة للتحديث عند اكتمال البيانات.</p>
+      <p class="footer-note">اضغط على أي اسم لفتح صفحته المستقلة بقصيدته وبياناته الكاملة.</p>
     </section>
   </main>
-  <script src="js/family-data.js"></script>
-  <script src="js/app.js"></script>
+
+  <script>
+    const FAMILY_ACCESS_CODES = ["khalil", "ود الضالع"];
+    const AUTH_KEY = "family_tree_authed_v1";
+    const BRANCH_KEY = "family_tree_active_wife_v1";
+
+    const familyData = {
+      root: {
+        name: "عبدالدائم مصطفى علي",
+        nickname: "ودالضالع",
+        birthYear: 1935,
+        deathYear: 2021,
+        totalChildren: 18
+      },
+      wives: {
+        halima: {
+          name: "حليمة حسن علي مدني",
+          reportedChildren: 10,
+          people: [
+            { id: "shae-aldin", name: "شاع الدين عبدالدائم", type: "ابن", birthYear: 1959, spouse: "حنان", residence: "مصر", occupation: "أستاذ ومربي", education: "جامعي", roleNote: "الابن الأكبر · صرخة الولادة الأولى · الأبو الربّى الإخوان", children: ["محمد", "ريان", "رفيدة", "ريم", "فاطمة"] },
+            { id: "azhari", name: "أزهري عبدالدائم", type: "ابن", birthYear: 1968, spouse: "نعمة حاج علي", residence: "السعودية", education: "جامعي", children: ["محمد", "يوسف", "عبدالله", "مصطفى", "حاج علي", "بشرى", "دفع الله"] },
+            { id: "ezz-aldin", name: "عزالدين عبدالدائم", type: "ابن", birthYear: 1970, spouse: "طيبة علي", residence: "السعودية", occupation: "مستثمر", education: "جامعي", roleNote: "عزّ الحارة ومُعين الناس", children: ["أسيل", "محمد عزالدين", "حليمة", "إسراء", "حنين", "حلا"] },
+            { id: "abdullah", name: "عبدالله عبدالدائم", type: "ابن", birthYear: 1971, spouse: "سلمى الحاج", residence: "السودان", occupation: "مدرب رياضي", education: "جامعي", children: ["تامر", "محمد", "تالين", "ترتيل", "تبيان"] },
+            { id: "najm-aldin", name: "نجم الدين عبدالدائم", type: "ابن", birthYear: 1976, spouse: "هند علي", residence: "السودان", occupation: "ضابط شرطة", education: "جامعي", roleNote: "سند المحتاج وعون الناس", children: ["أحمد", "لينا", "لمى", "لمار", "إيثار", "محمد", "أريام"] },
+            { id: "mohammed", name: "محمد عبدالدائم", type: "ابن", birthYear: 1979, spouse: "آمنة ياسين", residence: "السعودية", education: "جامعي", roleNote: "آخر العنقود · أبو كريم · ضحوك القلب", children: ["فارس", "رنا", "كريم", "ياسين"] },
+            { id: "iqbal", name: "إقبال عبدالدائم", type: "بنت", birthYear: 1966, spouse: "محمد سراج مصطفى", residence: "السعودية", roleNote: "أم خليل · طباخة العائلة وحنينة القلب", children: ["خالد محمد سراج", "وليد خالد محمد سراج", "خليل محمد سراج"] },
+            { id: "hajar", name: "هاجر عبدالدائم", type: "بنت", birthYear: 1974, spouse: "أحمد محمد توم", residence: "السعودية", roleNote: "هجورة · سند الإخوان وعونهم", children: ["مصطفى الأمين", "روميساء أحمد", "محمد أحمد"] },
+            { id: "fathia", name: "فتحية عبدالدائم", type: "بنت", birthYear: 1977, spouse: "بشرى علي حسن مدني", residence: "السعودية" },
+            { id: "zuhal", name: "زحل عبدالدائم", type: "بنت", birthYear: 1982, spouse: "سموأل عبدالرحيم", residence: "السودان", education: "جامعي", children: ["ريناد", "رتاج", "عبدالرحيم", "رنيم"] }
+          ]
+        },
+        aziza: {
+          name: "عزيزة الصديق عمر",
+          reportedChildren: 8,
+          people: [
+            { id: "mustafa", name: "مصطفى", type: "ابن", birthYear: 2006 },
+            { id: "al-amin", name: "الأمين", type: "ابن", birthYear: 2008 },
+            { id: "najla", name: "نجلاء", type: "بنت", spouse: "دفع الله محمود", children: ["تنزيل", "محمود", "موفق", "سحر"] },
+            { id: "lamia", name: "لمياء", type: "بنت", spouse: "عوض", children: ["محمد"] },
+            { id: "fatima", name: "فاطمة", type: "بنت", spouse: "محمد صديق", children: ["مكة", "الصديق"] },
+            { id: "layali", name: "ليالي", type: "بنت", spouse: "علي قماد", children: ["سحر"] },
+            { id: "wijdan", name: "وجدان", type: "بنت", spouse: "صديق", children: ["نور العين"] },
+            { id: "eman", name: "إيمان", type: "بنت", spouse: "غير متزوجة", education: "الصف الأول الثانوي" }
+          ]
+        }
+      }
+    };
+
+    const $ = (id) => document.getElementById(id);
+    let activeWife = localStorage.getItem(BRANCH_KEY) === "aziza" ? "aziza" : "halima";
+    let activeFilter = "all";
+
+    function normalizeCode(val) {
+      return (val || "")
+        .trim()
+        .toLowerCase()
+        .replace(/[أإآ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/ى/g, "ي")
+        .replace(/\s+/g, " ");
+    }
+
+    function isValidAccessCode(val) {
+      const entered = normalizeCode(val);
+      return FAMILY_ACCESS_CODES.some((c) => normalizeCode(c) === entered);
+    }
+
+    const toggleBtn = $("toggleCodeBtn");
+    const codeInput = $("familyCode");
+    toggleBtn.addEventListener("click", () => {
+      const hidden = codeInput.type === "password";
+      codeInput.type = hidden ? "text" : "password";
+      toggleBtn.textContent = hidden ? "إخفاء" : "إظهار";
+    });
+
+    function openPersonPage(person, branchName) {
+      const payload = { ...person, branchName };
+      try {
+        localStorage.setItem("selectedFamilyPerson", JSON.stringify(payload));
+        sessionStorage.setItem("selectedFamilyPerson", JSON.stringify(payload));
+      } catch (e) {}
+      window.location.href = `person.html?id=${encodeURIComponent(person.id)}`;
+    }
+
+    function renderBranch(key) {
+      activeWife = familyData.wives[key] ? key : "halima";
+      localStorage.setItem(BRANCH_KEY, activeWife);
+      const branch = familyData.wives[activeWife];
+      $("branchName").textContent = branch.name;
+
+      document.querySelectorAll(".tab").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.wife === activeWife);
+      });
+
+      const query = normalizeCode($("searchInput").value);
+      const filtered = branch.people.filter((person) => {
+        if (activeFilter !== "all" && person.type !== activeFilter) return false;
+        if (!query) return true;
+        const haystack = [
+          person.name,
+          person.occupation,
+          person.education,
+          person.residence,
+          person.roleNote,
+          person.birthYear
+        ].filter(Boolean).join(" ");
+        return normalizeCode(haystack).includes(query);
+      });
+
+      $("branchCount").textContent =
+        filtered.length === branch.people.length
+          ? `${branch.reportedChildren} أفراد`
+          : `${filtered.length} من ${branch.people.length}`;
+
+      const listEl = $("peopleList");
+      listEl.innerHTML = "";
+
+      if (!filtered.length) {
+        const empty = document.createElement("div");
+        empty.className = "empty-state";
+        empty.textContent = "لا توجد نتائج مطابقة للبحث أو التصفية الحالية.";
+        listEl.appendChild(empty);
+        return;
+      }
+
+      filtered.forEach((person) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "person";
+        const parts = [];
+        if (person.occupation) parts.push(person.occupation);
+        if (person.education) parts.push(`تعليم ${person.education}`);
+        if (person.birthYear) parts.push(`مواليد ${person.birthYear}`);
+        if (!parts.length) parts.push(person.type);
+
+        button.innerHTML = `<span><span class="person-name"></span><span class="person-meta"></span></span><span class="chevron">‹</span>`;
+        button.querySelector(".person-name").textContent = person.name;
+        button.querySelector(".person-meta").textContent = parts.join(" · ");
+        button.addEventListener("click", () => openPersonPage(person, branch.name));
+        listEl.appendChild(button);
+      });
+    }
+
+    function showApp() {
+      $("welcome").hidden = true;
+      $("app").hidden = false;
+      renderBranch(activeWife);
+    }
+
+    $("enterBtn").addEventListener("click", () => {
+      if (isValidAccessCode(codeInput.value)) {
+        $("loginMessage").textContent = "";
+        localStorage.setItem(AUTH_KEY, "1");
+        showApp();
+      } else {
+        $("loginMessage").textContent = "رمز الدخول غير صحيح.";
+      }
+    });
+
+    codeInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") $("enterBtn").click();
+    });
+
+    $("searchInput").addEventListener("input", () => renderBranch(activeWife));
+
+    document.querySelectorAll(".filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll(".filter-pill").forEach((b) => b.classList.toggle("active", b === btn));
+        renderBranch(activeWife);
+      });
+    });
+
+    $("logoutBtn").addEventListener("click", () => {
+      localStorage.removeItem(AUTH_KEY);
+      $("app").hidden = true;
+      $("welcome").hidden = false;
+      codeInput.value = "";
+      $("searchInput").value = "";
+      activeFilter = "all";
+      document.querySelectorAll(".filter-pill").forEach((b) => b.classList.toggle("active", b.dataset.filter === "all"));
+    });
+
+    document.querySelectorAll(".tab").forEach((btn) => {
+      btn.addEventListener("click", () => renderBranch(btn.dataset.wife));
+    });
+
+    if (localStorage.getItem(AUTH_KEY) === "1") {
+      showApp();
+    }
+  </script>
 </body>
 </html>
